@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src blob: data:; base-uri 'none'; form-action 'none'">
+<title>Mermaid sequence colors — click a diagram to colour it</title>
+<meta name="description" content="Click a participant, message or note in a Mermaid sequence diagram to colour it, then save SVG or PNG. Runs in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Mermaid sequence colors</h1>
+  <p>Click a participant, a message or a note, then pick a colour. The choice is written into your text as a comment, so it stays valid Mermaid. Nothing is uploaded.</p>
+</header>
+<main>
+  <textarea id="source" spellcheck="false" placeholder="sequenceDiagram" aria-label="Mermaid sequence diagram"></textarea>
+  <div class="row" id="palette" role="group" aria-label="Colours"><span id="picked">Nothing selected.</span></div>
+  <p id="status" role="status"></p>
+  <div id="preview"></div>
+  <div class="row">
+    <button type="button" id="png" class="main">Save PNG</button>
+    <button type="button" id="svg">Save SVG</button>
+    <button type="button" id="copy">Copy text</button>
+    <button type="button" id="example">Example</button>
+  </div>
+</main>
+<footer>
+  <p>Not affiliated with Mermaid. <a href="https://github.com/z00mggwp/mermaid-sequence-colors">Source (MIT)</a></p>
+</footer>
+<script src="vendor/mermaid.min.js"></script>
+<script src="src/colors.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
