@@ -54,7 +54,7 @@
           paint(g.querySelectorAll('rect'), { fill: soft, stroke: strong });
           paint(g.querySelectorAll('text, tspan'), { fill: strong });
         } else {
-          paint(g.querySelectorAll('line, path'), { stroke: strong });
+          paint(g.querySelectorAll('line, path, polyline'), { stroke: strong });
           paint(g.querySelectorAll('polygon, circle'), { fill: strong, stroke: strong });
           paint(g.querySelectorAll('text.messageText, text.messageText tspan'), { fill: strong });
         }
